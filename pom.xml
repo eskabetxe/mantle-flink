@@ -6,6 +6,10 @@
     <version>${revision}</version>
     <packaging>pom</packaging>
 
+    <modules>
+        <module>mantle-libs</module>
+    </modules>
+
     <properties>
         <revision>1-SNAPSHOT</revision>
         <project.build.sourceEncoding>${project.encoding}</project.build.sourceEncoding>
